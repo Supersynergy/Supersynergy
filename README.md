@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/supersynergy-mark.png" alt="SuperSynergy" width="128">
-</p>
 
 # Maxim · AI Systems Engineer
 
