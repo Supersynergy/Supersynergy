@@ -1,124 +1,138 @@
 <p align="center">
   <a href="https://github.com/Supersynergy">
-    <img src="assets/supersynergy-logo.png" alt="SuperSynergy" width="260">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/supersynergy-logo-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/supersynergy-logo.png">
+      <img src="assets/supersynergy-logo.png" alt="SuperSynergy" width="320">
+    </picture>
   </a>
 </p>
 
 <h1 align="center">Maxim · SuperSynergy</h1>
 
 <p align="center">
-  <strong>AI Systems Engineer · Local-First Developer Tools & Agent Infrastructure</strong><br>
-  I find where engineering workflows break down and build fast, local-first tools to fix them.
+  <strong>AI Systems Engineer · Local-First Developer Tools · Multi-Agent Infrastructure</strong>
 </p>
 
 <p align="center">
-  <a href="#prime-project">Prime Project</a> ·
-  <a href="#top-10-projects">Top 10 Projects</a> ·
+  <img src="https://img.shields.io/badge/Rust-Systems_%26_CLI-000000?style=flat-square&logo=rust" alt="Rust">
+  <img src="https://img.shields.io/badge/Swift-macOS_SwiftUI%2FAppKit-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift macOS">
+  <img src="https://img.shields.io/badge/TypeScript-Bun_%26_Node-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/SQLite-WAL_%26_FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/AI_Agents-MCP_%26_Context_Engineering-6D28D9?style=flat-square" alt="AI Agents & MCP">
+  <img src="https://img.shields.io/badge/Open_Source-45%2B_Repos-059669?style=flat-square" alt="Open Source">
+</p>
+
+<p align="center">
+  <a href="#about-maxim">Story</a> ·
+  <a href="#prime-projects">7 Prime Projects</a> ·
+  <a href="#awesome-lists">Awesome Lists</a> ·
+  <a href="#recruiter-snapshot">Tech Stack & Roles</a> ·
   <a href="#field-notes">Field Notes</a> ·
-  <a href="#find-a-tool-for-the-job">Tool Guide</a> ·
   <a href="#get-in-touch">Contact</a>
 </p>
 
 ---
 
-<a id="prime-project"></a>
+<a id="about-maxim"></a>
 
-## Prime Project: Find Everything
+## About Maxim
 
-<p align="center">
-  <a href="https://github.com/Supersynergy/find-everything">
-    <img src="assets/projects/find-everything.webp" width="520" alt="Find Everything: Local macOS Search for 18M+ Files">
-  </a>
-</p>
+Every tool on this profile started as a real bottleneck I refused to live with. When macOS Spotlight stalled on **18 million local files**, I built a native Swift and SQLite engine that searches them in under 50 milliseconds without wearing out an SSD. When AI coding agents burned 100k tokens re-running the same test suites or marked broken tasks as done, I built local memory, adaptive skill routing, and proof-gated task coordination so agents stay fast, verifiable, and grounded in source evidence.
 
-**[Find Everything](https://github.com/Supersynergy/find-everything)** is a native SwiftUI/AppKit macOS file search app, JSON CLI, and MCP server built for massive local disks (**18M+ indexed files** without Spotlight):
+I work end to end: from profiling SQLite query plans, IPC sockets, and native macOS AppKit tables to designing deterministic evaluation harnesses, Model Context Protocol (MCP) servers, and upstream bug fixes in external open-source codebases.
 
-- **Instant search & navigation:** sub-50 ms SQLite trigram lookups, zero-fsync count caching, drag-resizable `Name`/`Path` columns, quick-filter chips, clickable folder breadcrumbs, and a complete native macOS menu bar.
-- **Smart incremental indexing & reversible de-indexing:** bridge multi-day gaps in seconds with `fe catch-up auto` or refresh single folders via `fe extend`, without full rebuilds. Exclude noisy folders from the right-click menu or scope popover (`×`) without ever touching files on disk.
-- **Built-in power tools:** on-demand Storage Inspector (treemap, largest items, duplicates), local document text/OCR search, and SSH-aware remote storage commands.
+<a id="recruiter-snapshot"></a>
 
-[Explore Find Everything →](https://github.com/Supersynergy/find-everything) · [Latest Releases](https://github.com/Supersynergy/find-everything/releases)
+### Engineering & Recruiter Snapshot
+
+| Area | Focus & Keywords |
+| --- | --- |
+| **Target Roles** | Staff / Principal AI Systems Engineer · Founding Engineer · Developer Productivity & Tooling Architect · Agentic Infrastructure Engineer |
+| **AI & Agent Engineering** | AI Coding Agents, Multi-Agent Orchestration, Model Context Protocol (MCP), Context Engineering, Token & Latency Optimization, Evaluation Harnesses, Verification Gates, Local LLM Inference, Hybrid Search (FTS5 + Embeddings) |
+| **Systems & Production Stack** | Rust, Swift / SwiftUI / AppKit (macOS), TypeScript / Bun / Node.js, SQLite (WAL, FTS5, Index Tuning), Systems Programming, CLI Architecture, Unix Sockets / IPC, Performance Benchmarking |
+| **Verified Track Record** | 45+ Public Open-Source Repositories · 18M+ File Live Index Benchmarks · Merged Upstream PRs ([Unsloth](https://github.com/unslothai/unsloth/pull/9630), [Moli](https://github.com/lexmount/moli/pull/2661)) · Published Token-Efficiency Field Notes (**-42%** measured) |
 
 ---
 
 <!-- BEGIN PROJECT GALLERY -->
-<a id="top-10-projects"></a>
+<a id="prime-projects"></a>
 
-## Top 10 Projects
+## 7 Prime Projects
 
-Focused on the **10 highest-impact tools and guides**, ordered by practical everyday value.
+My seven flagship engineering projects, built local-first for real daily workloads.
 
-### Core Software & Agent Infrastructure
+### 1. Find Everything (Flagship)
 
-<p>
-  <a href="https://github.com/Supersynergy/find-everything"><img src="assets/projects/find-everything.webp" width="360" alt="Find Everything (open repository)"></a>
-  <a href="https://github.com/Supersynergy/openfilm"><img src="assets/projects/openfilm.webp" width="360" alt="OpenFilm (open repository)"></a>
+<p align="center">
+  <a href="https://github.com/Supersynergy/find-everything">
+    <img src="assets/projects/find-everything.webp" width="460" alt="Find Everything: Native macOS File Search for 18M+ Files">
+  </a>
 </p>
 
-1. **[Find Everything](https://github.com/Supersynergy/find-everything)** *(Prime)* · Native macOS file search across 18M+ files with smart incremental catch-up, reversible de-indexing, Storage Inspector, CLI & MCP.
-2. **[OpenFilm](https://github.com/Supersynergy/openfilm)** · Open-source AI video agent that turns any coding agent into a full-control video studio with editable timelines.
+**[Find Everything](https://github.com/Supersynergy/find-everything)** · Native macOS SwiftUI/AppKit file search, JSON CLI, and MCP server for **18M+ files** without Spotlight. Sub-50 ms SQLite trigram search, smart incremental catch-up (`fe catch-up auto` / `fe extend`), reversible de-indexing, quick-filter chips, Storage Inspector, and local document/OCR search.
+`Swift` `AppKit` `TypeScript` `Bun` `SQLite FTS5` `MCP`
+
+### 2–7. Core Agent Infrastructure & Local-First Apps
+
+<p>
+  <a href="https://github.com/Supersynergy/synapse-memory"><img src="assets/projects/synapse-memory.webp" width="360" alt="Synapse Memory (open repository)"></a>
+  <a href="https://github.com/Supersynergy/superiss"><img src="assets/projects/superiss.webp" width="360" alt="Superiss (open repository)"></a>
+</p>
+
+2. **[Synapse Memory](https://github.com/Supersynergy/synapse-memory)** · Local-first SQLite memory for coding agents in Rust. Stores dated decisions and source citations in one file with zero server overhead. `Rust` `SQLite` `AI Memory`
+3. **[Superiss](https://github.com/Supersynergy/superiss)** · Multi-agent task coordination with atomic ownership claims, bounded leases, and required passing checks before any task can close. `Multi-Agent` `CLI` `MCP`
 
 <p>
   <a href="https://github.com/Supersynergy/agent-token-saver"><img src="assets/projects/agent-token-saver.webp" width="360" alt="Agent Token Saver (open repository)"></a>
-  <a href="https://github.com/Supersynergy/synapse-memory"><img src="assets/projects/synapse-memory.webp" width="360" alt="Synapse Memory (open repository)"></a>
+  <a href="https://github.com/Supersynergy/agent-token-saver-skill-router"><img src="assets/projects/agent-token-saver-skill-router.webp" width="360" alt="Skill Router (open repository)"></a>
 </p>
 
-3. **[Agent Token Saver](https://github.com/Supersynergy/agent-token-saver)** · Run verification checks once, retain complete evidence, and cut coding-agent token waste.
-4. **[Synapse Memory](https://github.com/Supersynergy/synapse-memory)** · Local-first SQLite memory for coding assistants with dated facts and source citations.
+4. **[Agent Token Saver](https://github.com/Supersynergy/agent-token-saver)** · Run verification suites once, preserve complete evidence, and cut redundant LLM token waste across coding-agent sessions. `TypeScript` `Bun` `Token Optimization`
+5. **[Skill Router](https://github.com/Supersynergy/agent-token-saver-skill-router)** · Adaptive context routing that loads only the 1 to 3 skills a task needs instead of stuffing 40 prompts into every turn. `Context Engineering` `Routing`
 
 <p>
-  <a href="https://github.com/Supersynergy/superiss"><img src="assets/projects/superiss.webp" width="360" alt="Superiss (open repository)"></a>
+  <a href="https://github.com/Supersynergy/openfilm"><img src="assets/projects/openfilm.webp" width="360" alt="OpenFilm (open repository)"></a>
   <a href="https://github.com/Supersynergy/HeavenKey"><img src="assets/projects/HeavenKey.webp" width="360" alt="HeavenKey (open repository)"></a>
 </p>
 
-5. **[Superiss](https://github.com/Supersynergy/superiss)** · Local task coordination for coding agents with atomic ownership claims and proof before done.
-6. **[HeavenKey](https://github.com/Supersynergy/HeavenKey)** · Local-first password manager and passkeys for desktop and Android with encrypted device sync.
+6. **[OpenFilm](https://github.com/Supersynergy/openfilm)** · Open-source AI video agent that turns any coding agent into a controllable video studio with editable timelines. `AI Video` `Programmable Media`
+7. **[HeavenKey](https://github.com/Supersynergy/HeavenKey)** · Local-first password manager and passkeys for desktop and Android with encrypted device sync and browser extensions. `Security` `Passkeys` `Cross-Platform`
 
-### Skill Routing & Curated Guides
+---
 
-<p>
-  <a href="https://github.com/Supersynergy/agent-token-saver-skill-router"><img src="assets/projects/agent-token-saver-skill-router.webp" width="360" alt="Skill Router (open repository)"></a>
-  <a href="https://github.com/Supersynergy/awesome-ai-video-editing"><img src="assets/projects/awesome-ai-video-editing.webp" width="360" alt="AI Video Editing (open repository)"></a>
-</p>
+<a id="awesome-lists"></a>
 
-7. **[Skill Router](https://github.com/Supersynergy/agent-token-saver-skill-router)** · Load only the skills a task needs instead of stuffing dozens of prompts into context.
-8. **[AI Video Editing](https://github.com/Supersynergy/awesome-ai-video-editing)** · 110+ curated AI video editing tools, MCP servers, and programmable CLI media pipelines.
+## Awesome Lists & Open-Source Engineering Guides
+
+Benchmarked, link-checked engineering guides curated for developers and AI teams.
 
 <p>
-  <a href="https://github.com/Supersynergy/awesome-ai-agents-2026"><img src="assets/projects/awesome-ai-agents-2026.webp" width="360" alt="AI Agents 2026 (open repository)"></a>
-  <a href="https://github.com/Supersynergy/awesome-awesome-best-of-repo-lists"><img src="assets/projects/awesome-awesome-best-of-repo-lists.webp" width="360" alt="Awesome Awesome Best of Repo Lists (open repository)"></a>
+  <a href="https://github.com/Supersynergy/awesome-ai-video-editing"><img src="assets/projects/awesome-ai-video-editing.webp" width="360" alt="Awesome AI Video Editing (open repository)"></a>
+  <a href="https://github.com/Supersynergy/awesome-ai-agents-2026"><img src="assets/projects/awesome-ai-agents-2026.webp" width="360" alt="Awesome AI Agents 2026 (open repository)"></a>
 </p>
 
-9. **[AI Agents 2026](https://github.com/Supersynergy/awesome-ai-agents-2026)** · Compare AI agents for coding, research, and automation by runtime and real setup needs.
-10. **[Awesome Best-of Repo Lists](https://github.com/Supersynergy/awesome-awesome-best-of-repo-lists)** · Meta-catalog indexing 967 curated repo lists across 15 categories in 18 languages.
+| Guide | What You Find Inside |
+| --- | --- |
+| **[Awesome AI Video Editing](https://github.com/Supersynergy/awesome-ai-video-editing)** | 110+ AI video editing tools, MCP servers, and programmable CLI media pipelines |
+| **[Awesome AI Agents 2026](https://github.com/Supersynergy/awesome-ai-agents-2026)** | Side-by-side comparison of coding, research, and automation agents by runtime and setup |
+| **[Awesome Awesome Best of Repo Lists](https://github.com/Supersynergy/awesome-awesome-best-of-repo-lists)** | Meta-catalog indexing 967 curated repo lists across 15 categories in 18 languages |
+| **[Awesome Agentic Coding](https://github.com/Supersynergy/awesome-agentic-coding)** | 50+ tools, skills, hooks, and deep-dive guides for reliable AI coding workflows |
+| **[Awesome Software Gamechanger Stack](https://github.com/Supersynergy/awesome-software-gamechanger-stack)** | Benchmark-backed modern replacements for slow legacy developer and infra stacks |
+| **[Awesome Local AI Agents](https://github.com/Supersynergy/awesome-local-ai-agents)** | Local LLM runners, quantization tradeoffs, privacy-first RAG, and hardware sizing |
 
-[Browse all public repositories →](https://github.com/Supersynergy?tab=repositories&type=source)
+[Browse all 45+ public repositories →](https://github.com/Supersynergy?tab=repositories&type=source)
 <!-- END PROJECT GALLERY -->
 
 ---
 
 <a id="field-notes"></a>
 
-## Field Notes & Upstream Fixes
+## Field Notes & Merged Upstream Fixes
 
-- **002 · [When less context costs more](https://github.com/Supersynergy/Supersynergy/blob/main/field-notes/002-when-less-context-costs-more.md):** One Codex setup, three tasks. A large Git diff used **42% fewer tokens**, while a process table used **32% more**.
-- **001 · [Why a large PDF could disappear from an Unsloth Studio chat](https://github.com/Supersynergy/Supersynergy/blob/main/field-notes/001-unsloth-attachments.md):** Traced silent missing passages to the retrieval fallback ([merged fix](https://github.com/unslothai/unsloth/pull/9630)).
+- **002 · [When less context costs more](https://github.com/Supersynergy/Supersynergy/blob/main/field-notes/002-when-less-context-costs-more.md):** Measured one Codex setup across three tasks. A large Git diff used **42% fewer tokens**, while a process table used **32% more**.
+- **001 · [Why a large PDF could disappear from an Unsloth Studio chat](https://github.com/Supersynergy/Supersynergy/blob/main/field-notes/001-unsloth-attachments.md):** Traced silent missing passages to the retrieval fallback and shipped the [merged fix (`unslothai/unsloth#9630`)](https://github.com/unslothai/unsloth/pull/9630).
 - **Moli (Rust automation browser):** Merged upstream fixes for a debugger reconnect race ([PR #2661](https://github.com/lexmount/moli/pull/2661)) and missing events across redirects ([PR #2663](https://github.com/lexmount/moli/pull/2663)).
-
----
-
-<a id="find-a-tool-for-the-job"></a>
-
-## Find a Tool for the Job
-
-| Goal | Start here |
-| --- | --- |
-| Search millions of files on macOS instantly without Spotlight | **[Find Everything](https://github.com/Supersynergy/find-everything)** |
-| Turn a coding agent into a controllable AI video studio | **[OpenFilm](https://github.com/Supersynergy/openfilm)** · [AI Video Editing](https://github.com/Supersynergy/awesome-ai-video-editing) |
-| Cut agent token waste and keep verifiable check evidence | **[Agent Token Saver](https://github.com/Supersynergy/agent-token-saver)** · [Skill Router](https://github.com/Supersynergy/agent-token-saver-skill-router) |
-| Give coding sessions persistent local memory and task handoffs | **[Synapse Memory](https://github.com/Supersynergy/synapse-memory)** · **[Superiss](https://github.com/Supersynergy/superiss)** |
-| Keep passwords and passkeys local with encrypted sync | **[HeavenKey](https://github.com/Supersynergy/HeavenKey)** |
-| Compare agents or explore curated open-source catalogs | **[AI Agents 2026](https://github.com/Supersynergy/awesome-ai-agents-2026)** · **[Awesome Best-of Repo Lists](https://github.com/Supersynergy/awesome-awesome-best-of-repo-lists)** |
 
 ---
 
@@ -126,8 +140,10 @@ Focused on the **10 highest-impact tools and guides**, ordered by practical ever
 
 ## Get in Touch
 
-For engineering roles or collaborations in developer productivity, local-first tools, or AI agent systems, [open a conversation on this profile repository](https://github.com/Supersynergy/Supersynergy/issues/new).
+Open to conversations around **Staff / Principal AI Systems Engineering**, **Founding Engineer** roles, **Developer Productivity**, and **Agentic Infrastructure**.
+
+[Start a conversation on GitHub →](https://github.com/Supersynergy/Supersynergy/issues/new)
 
 <p align="center">
-  <sub>Made by <a href="https://github.com/Supersynergy">SuperSynergy</a> · <a href="https://github.com/Supersynergy/find-everything">Find Everything</a></sub>
+  <sub>Made by <a href="https://github.com/Supersynergy">SuperSynergy</a> · Flagship: <a href="https://github.com/Supersynergy/find-everything">Find Everything</a></sub>
 </p>
