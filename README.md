@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="#about-maxim">Story</a> ·
-  <a href="#prime-projects">7 Prime Projects</a> ·
+  <a href="#prime-projects">9 Prime Projects</a> ·
   <a href="#awesome-lists">Awesome Lists</a> ·
   <a href="#recruiter-snapshot">Tech Stack & Roles</a> ·
   <a href="#field-notes">Field Notes</a> ·
@@ -58,9 +58,9 @@ I work end to end: from profiling SQLite query plans, IPC sockets, and native ma
 <!-- BEGIN PROJECT GALLERY -->
 <a id="prime-projects"></a>
 
-## 7 Prime Projects
+## 9 Prime Projects
 
-My seven flagship engineering projects, built local-first for real daily workloads.
+My nine flagship engineering projects, built local-first for real daily workloads.
 
 ### 1. Find Everything (Flagship)
 
@@ -73,31 +73,41 @@ My seven flagship engineering projects, built local-first for real daily workloa
 **[Find Everything](https://github.com/Supersynergy/find-everything)** · Native macOS SwiftUI/AppKit file search, JSON CLI, and MCP server for **18M+ files** without Spotlight. Sub-50 ms SQLite trigram search, smart incremental catch-up (`fe catch-up auto` / `fe extend`), reversible de-indexing, quick-filter chips, Storage Inspector, and local document/OCR search.
 `Swift` `AppKit` `TypeScript` `Bun` `SQLite FTS5` `MCP`
 
-### 2–7. Core Agent Infrastructure & Local-First Apps
+### 2–3. Local-First Desktop Workbenches
+
+<p>
+  <a href="https://github.com/Supersynergy/MDMaster"><img src="assets/projects/mdmaster.webp" width="360" alt="MDMaster (open repository)"></a>
+  <a href="https://github.com/Supersynergy/DBMaster"><img src="assets/projects/dbmaster.webp" width="360" alt="DBMaster (open repository)"></a>
+</p>
+
+2. **[MDMaster](https://github.com/Supersynergy/MDMaster)** · Local-first Markdown editor and GitHub-fidelity preview for macOS, Windows, and Linux. Opens **200 KB – 32 MB** books without UI freezes, supports live in-preview `⌘F` search, scroll-synced TOC, atomic saves, and built-in Warm Handoffs (`>>>Userantwort:`). `Rust` `Tauri` `TypeScript` `Markdown` `Local-First`
+3. **[DBMaster](https://github.com/Supersynergy/DBMaster)** · Native Rust desktop data workbench for **20+ formats** (CSV/TSV `.gz`/`.zst`/UTF-16, XLSX, Parquet, DuckDB, SQLite, Arrow). Cross-source lead lookup with verifiable source-row evidence, in-place DuckDB SQL, spreadsheet formulas, schema/data diffs, and MCP server. `Rust` `DuckDB` `SQLite` `Parquet` `MCP`
+
+### 4–9. Core Agent Infrastructure & Local-First Apps
 
 <p>
   <a href="https://github.com/Supersynergy/synapse-memory"><img src="assets/projects/synapse-memory.webp" width="360" alt="Synapse Memory (open repository)"></a>
   <a href="https://github.com/Supersynergy/superiss"><img src="assets/projects/superiss.webp" width="360" alt="Superiss (open repository)"></a>
 </p>
 
-2. **[Synapse Memory](https://github.com/Supersynergy/synapse-memory)** · Local-first SQLite memory for coding agents in Rust. Stores dated decisions and source citations in one file with zero server overhead. `Rust` `SQLite` `AI Memory`
-3. **[Superiss](https://github.com/Supersynergy/superiss)** · Multi-agent task coordination with atomic ownership claims, bounded leases, and required passing checks before any task can close. `Multi-Agent` `CLI` `MCP`
+4. **[Synapse Memory](https://github.com/Supersynergy/synapse-memory)** · Local-first SQLite memory for coding agents in Rust. Stores dated decisions and source citations in one file with zero server overhead. `Rust` `SQLite` `AI Memory`
+5. **[Superiss](https://github.com/Supersynergy/superiss)** · Multi-agent task coordination with atomic ownership claims, bounded leases, and required passing checks before any task can close. `Multi-Agent` `CLI` `MCP`
 
 <p>
   <a href="https://github.com/Supersynergy/agent-token-saver"><img src="assets/projects/agent-token-saver.webp" width="360" alt="Agent Token Saver (open repository)"></a>
   <a href="https://github.com/Supersynergy/agent-token-saver-skill-router"><img src="assets/projects/agent-token-saver-skill-router.webp" width="360" alt="Skill Router (open repository)"></a>
 </p>
 
-4. **[Agent Token Saver](https://github.com/Supersynergy/agent-token-saver)** · Run verification suites once, preserve complete evidence, and cut redundant LLM token waste across coding-agent sessions. `TypeScript` `Bun` `Token Optimization`
-5. **[Skill Router](https://github.com/Supersynergy/agent-token-saver-skill-router)** · Adaptive context routing that loads only the 1 to 3 skills a task needs instead of stuffing 40 prompts into every turn. `Context Engineering` `Routing`
+6. **[Agent Token Saver](https://github.com/Supersynergy/agent-token-saver)** · Run verification suites once, preserve complete evidence, and cut redundant LLM token waste across coding-agent sessions. `TypeScript` `Bun` `Token Optimization`
+7. **[Skill Router](https://github.com/Supersynergy/agent-token-saver-skill-router)** · Adaptive context routing that loads only the 1 to 3 skills a task needs instead of stuffing 40 prompts into every turn. `Context Engineering` `Routing`
 
 <p>
   <a href="https://github.com/Supersynergy/openfilm"><img src="assets/projects/openfilm.webp" width="360" alt="OpenFilm (open repository)"></a>
   <a href="https://github.com/Supersynergy/HeavenKey"><img src="assets/projects/HeavenKey.webp" width="360" alt="HeavenKey (open repository)"></a>
 </p>
 
-6. **[OpenFilm](https://github.com/Supersynergy/openfilm)** · Open-source AI video agent that turns any coding agent into a controllable video studio with editable timelines. `AI Video` `Programmable Media`
-7. **[HeavenKey](https://github.com/Supersynergy/HeavenKey)** · Local-first password manager and passkeys for desktop and Android with encrypted device sync and browser extensions. `Security` `Passkeys` `Cross-Platform`
+8. **[OpenFilm](https://github.com/Supersynergy/openfilm)** · Open-source AI video agent that turns any coding agent into a controllable video studio with editable timelines. `AI Video` `Programmable Media`
+9. **[HeavenKey](https://github.com/Supersynergy/HeavenKey)** · Local-first password manager and passkeys for desktop and Android with encrypted device sync and browser extensions. `Security` `Passkeys` `Cross-Platform`
 
 ---
 
