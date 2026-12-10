@@ -80,7 +80,7 @@ My nine flagship engineering projects, built local-first for real daily workload
   <a href="https://github.com/Supersynergy/DBMaster"><img src="assets/projects/dbmaster.webp" width="360" alt="DBMaster (open repository)"></a>
 </p>
 
-2. **[MDMaster](https://github.com/Supersynergy/MDMaster)** · Local-first Markdown editor and GitHub-fidelity preview for macOS, Windows, and Linux. Opens **200 KB – 32 MB** books without UI freezes, supports live in-preview `⌘F` search, scroll-synced TOC, atomic saves, and built-in Warm Handoffs (`>>>Userantwort:`). `Rust` `Tauri` `TypeScript` `Markdown` `Local-First`
+2. **[MDMaster](https://github.com/Supersynergy/MDMaster)** · Local-first Markdown editor and GitHub-fidelity preview for macOS, Windows, and Linux. Opens massive Markdown books and giant logs without UI freezes (`O(1)` seek-based Rust streaming + virtualized Source), with live in-preview `⌘F` search, scroll-synced TOC, atomic saves, and built-in Warm Handoffs (`>>>Userantwort:`). `Rust` `Tauri` `TypeScript` `Markdown` `Local-First`
 3. **[DBMaster](https://github.com/Supersynergy/DBMaster)** · Native Rust desktop data workbench for **20+ formats** (CSV/TSV `.gz`/`.zst`/UTF-16, XLSX, Parquet, DuckDB, SQLite, Arrow). Cross-source lead lookup with verifiable source-row evidence, in-place DuckDB SQL, spreadsheet formulas, schema/data diffs, and MCP server. `Rust` `DuckDB` `SQLite` `Parquet` `MCP`
 
 ### 4–9. Core Agent Infrastructure & Local-First Apps
