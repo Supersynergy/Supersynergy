@@ -5,48 +5,82 @@
   </picture>
 </p>
 
-<h1 align="center">Maxim · AI Systems Engineer</h1>
-<p align="center">I build local tools for finding files, exploring data and checking the work of coding agents.</p>
+<h1 align="center">Maxim · Software Engineer</h1>
+<p align="center"><strong>If it can be built, I can build it.</strong></p>
+<p align="center">Custom software &nbsp; / &nbsp; AI systems &nbsp; / &nbsp; Cybersecurity &nbsp; / &nbsp; Games</p>
 <p align="center">
-  <a href="#prime-projects">Selected work</a> &nbsp; / &nbsp;
+  <a href="#prime-projects">6 Prime Projects</a> &nbsp; / &nbsp;
   <a href="#field-notes">Field notes</a> &nbsp; / &nbsp;
   <a href="#awesome-lists">Collections</a> &nbsp; / &nbsp;
-  <a href="#get-in-touch">Contact</a>
+  <a href="#get-in-touch">Work with me</a>
 </p>
 
 <a id="prime-projects"></a>
 
-## Selected work
+## 6 Prime Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Supersynergy/DBMaster"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/dbmaster.webp" alt="DBMaster desktop workspace" width="100%"></a>
+<a href="https://github.com/Supersynergy/DBMaster"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/dbmaster.webp" alt="DBMaster" width="100%"></a>
+<p><sub>01 &nbsp; / &nbsp; DATA WORKBENCH</sub></p>
 <h3><a href="https://github.com/Supersynergy/DBMaster">DBMaster</a></h3>
-Inspect a workbook, query a CSV with SQL or explore a database in one desktop workspace.
-<p><sub>RUST &nbsp; / &nbsp; DUCKDB &nbsp; / &nbsp; EGUI</sub></p>
-<a href="https://github.com/Supersynergy/DBMaster/tree/build/20261216.148">Latest source · Excel links and colour palettes →</a>
+<p>Explore Excel workbooks, query files with SQL and trace results back to their sources. My fork extends the workflow with linked cells and custom colour palettes.</p>
+<a href="https://github.com/Supersynergy/DBMaster/tree/build/20261216.148">View my build →</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Supersynergy/find-everything"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/find-everything.webp" alt="Find Everything on macOS" width="100%"></a>
+<a href="https://github.com/Supersynergy/find-everything"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/find-everything.webp" alt="Find Everything" width="100%"></a>
+<p><sub>02 &nbsp; / &nbsp; NATIVE MACOS</sub></p>
 <h3><a href="https://github.com/Supersynergy/find-everything">Find Everything</a></h3>
-Search a large local file index from a native Mac app or pipe the same results into a script.
-<p><sub>SWIFT &nbsp; / &nbsp; APPKIT &nbsp; / &nbsp; SQLITE</sub></p>
-<a href="https://github.com/Supersynergy/find-everything#readme">Explore the search engine →</a>
+<p>I built a file search engine for a Mac with millions of files. The same index serves a native interface and command-line scripts.</p>
+<a href="https://github.com/Supersynergy/find-everything#readme">Explore the engine →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Supersynergy/HeavenKey"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/HeavenKey.webp" alt="HeavenKey" width="100%"></a>
+<p><sub>03 &nbsp; / &nbsp; CYBERSECURITY</sub></p>
+<h3><a href="https://github.com/Supersynergy/HeavenKey">HeavenKey</a></h3>
+<p>Manage passwords and passkeys across desktop, Android and browser extensions. Encrypted sync connects your devices.</p>
+<a href="https://github.com/Supersynergy/HeavenKey#readme">Explore the vault →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Supersynergy/aya-neco"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/aya-neco.webp" alt="Aya Neco" width="100%"></a>
+<p><sub>04 &nbsp; / &nbsp; WALLET RESEARCH</sub></p>
+<h3><a href="https://github.com/Supersynergy/aya-neco">Aya Neco</a></h3>
+<p>What if a community could verify who contributed what? This research prototype connects contributions to outcomes through checkable receipts.</p>
+<a href="https://github.com/Supersynergy/aya-neco#readme">See the prototype →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Supersynergy/agentmaster"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/agentmaster.webp" alt="AgentMaster" width="100%"></a>
+<p><sub>05 &nbsp; / &nbsp; DEVELOPER TOOLS</sub></p>
+<h3><a href="https://github.com/Supersynergy/agentmaster">AgentMaster</a></h3>
+<p>See what each coding assistant is doing in plain language and steer several sessions from a single terminal window.</p>
+<a href="https://github.com/Supersynergy/agentmaster#readme">See the terminal →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Supersynergy/superiss"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/superiss.webp" alt="Superiss" width="100%"></a>
+<p><sub>06 &nbsp; / &nbsp; AGENT COORDINATION</sub></p>
+<h3><a href="https://github.com/Supersynergy/superiss">Superiss</a></h3>
+<p>Assign a task to one agent and define the check it must pass. The CLI and MCP server share the same record of who did what.</p>
+<a href="https://github.com/Supersynergy/superiss#readme">Inspect the workflow →</a>
 </td>
 </tr>
 </table>
 
-### Tools for coding agents
+<a id="about-maxim"></a>
 
-| Problem | Project |
-| :--- | :--- |
-| Verify a task before closing it | [Superiss](https://github.com/Supersynergy/superiss) |
-| Recover context across sessions | [Synapse Memory](https://github.com/Supersynergy/synapse-memory) |
-| Reduce repeated tool output | [Agent Token Saver](https://github.com/Supersynergy/agent-token-saver) |
-| Choose the right skill for a task | [Skill Router](https://github.com/Supersynergy/agent-token-saver-skill-router) |
+## What I build
 
-**More projects** &nbsp; [MDMaster](https://github.com/Supersynergy/MDMaster) · [OpenFilm](https://github.com/Supersynergy/openfilm) · [HeavenKey](https://github.com/Supersynergy/HeavenKey)
+I work across the stack, from a database query or a native interface to the services behind a product. For custom projects, I can start with a rough idea, build a working prototype and take it through release.
+
+- **Applications & games** — desktop and mobile apps, web products, game prototypes and interactive experiences.
+- **Security & data** — passkeys, encrypted sync, search engines and tools for exploring large datasets.
+- **AI & infrastructure** — agent orchestration, searchable memory, APIs and automation for engineering teams.
+
+**More work** &nbsp; [Synergine](https://github.com/Supersynergy/synergine) · [Ruf](https://github.com/Supersynergy/ruf) · [MDMaster](https://github.com/Supersynergy/MDMaster) · [Synapse Memory](https://github.com/Supersynergy/synapse-memory) · [Agent Token Saver](https://github.com/Supersynergy/agent-token-saver)
 
 <a id="field-notes"></a>
 
@@ -65,12 +99,13 @@ Search a large local file index from a native Mac app or pipe the same results i
 
 ---
 
-<a id="about-maxim"></a>
 <a id="recruiter-snapshot"></a>
 <a id="get-in-touch"></a>
 
 ## Work with me
 
-I work across Rust, Swift and TypeScript, from SQLite query plans to native interfaces. I’m interested in staff, principal and founding roles focused on AI infrastructure and developer tools.
+Have a product idea, a game mechanic to prototype or a workflow that needs a custom tool? Tell me who it’s for, what you want to change and what a good first version would do.
 
-**[Start a conversation on GitHub →](https://github.com/Supersynergy/Supersynergy/issues/new)**
+I’m also open to staff, principal and founding engineering roles. My core stack includes **Rust, Swift, TypeScript, SQLite and DuckDB**.
+
+**[Start a conversation on GitHub →](https://github.com/Supersynergy/Supersynergy/issues/new)** &nbsp; · &nbsp; [Browse all repositories](https://github.com/Supersynergy?tab=repositories&type=source)
