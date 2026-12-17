@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-<h1 align="center">Maxim · Software &amp; AI Systems Engineer</h1>
+<h1 align="center">Maxim · AI Systems Architect</h1>
 <p align="center"><strong>If it can be built, I can build it.</strong></p>
-<p align="center">Custom software &nbsp; / &nbsp; AI systems &nbsp; / &nbsp; Cybersecurity &nbsp; / &nbsp; Games</p>
+<p align="center">Agentic AI &nbsp; / &nbsp; LLM Infrastructure &nbsp; / &nbsp; Cybersecurity &nbsp; / &nbsp; Custom Software &amp; Games</p>
 <p align="center">
   <a href="#prime-projects">6 Prime Projects</a> &nbsp; / &nbsp;
   <a href="#recruiter-snapshot">Roles &amp; skills</a> &nbsp; / &nbsp;
@@ -73,15 +73,18 @@
 
 <a id="recruiter-snapshot"></a>
 
-## Engineering profile
+## AI systems architecture & software engineering
 
-I build software across desktop, mobile, web and backend systems. My strongest work connects those layers: a Mac app that controls an Android phone, a password manager that works across browsers and devices, and tools that make AI agents accountable for their results.
+I design and build systems that let AI agents share context, coordinate work and verify results. I also build the software around them: developer tools, backend services, security products and native apps for desktop and mobile.
 
-**Roles I’m open to** &nbsp; Staff Software Engineer · Principal Software Engineer · Founding Engineer · AI Systems Engineer · Developer Productivity Engineer
+**Architecture roles** · AI Systems Architect · AI Solutions Architect · AI Platform Architect
+
+**Engineering roles** · Staff Software Engineer · Principal Software Engineer · AI Infrastructure Engineer · Founding Engineer
 
 | Specialization | Technologies and project experience |
 | :--- | :--- |
-| **AI infrastructure & LLM tooling** | [Superiss](https://github.com/Supersynergy/superiss) coordinates coding agents through the CLI and Model Context Protocol (MCP). [Synapse Memory](https://github.com/Supersynergy/synapse-memory) brings full-text search and persistent memory to agent workflows. |
+| **Agentic AI & multi-agent orchestration** | [Superiss](https://github.com/Supersynergy/superiss) coordinates AI coding agents through a CLI and a Model Context Protocol (MCP) server. Each task has an owner and a check that must pass before completion. |
+| **LLM infrastructure & context engineering** | [Synapse Memory](https://github.com/Supersynergy/synapse-memory) gives AI agents persistent memory and full-text retrieval across sessions. [Agent Token Saver](https://github.com/Supersynergy/agent-token-saver) reduces repeated tool output in coding workflows. |
 | **Cybersecurity & identity** | [HeavenKey](https://github.com/Supersynergy/HeavenKey) brings together Rust, TypeScript, WebAuthn, passkeys, encrypted device synchronization and browser extensions. |
 | **Systems & performance engineering** | [Find Everything](https://github.com/Supersynergy/find-everything) combines Swift, SwiftUI, AppKit and SQLite for native macOS file search and incremental indexing. |
 | **Data engineering & analytics** | My [DBMaster fork](https://github.com/Supersynergy/DBMaster/tree/build/20261216.148) extends a Rust and DuckDB workbench for SQL, Excel, CSV and cross-source data exploration. |
