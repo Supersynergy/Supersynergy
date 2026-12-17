@@ -5,11 +5,12 @@
   </picture>
 </p>
 
-<h1 align="center">Maxim · Software Engineer</h1>
+<h1 align="center">Maxim · Software &amp; AI Systems Engineer</h1>
 <p align="center"><strong>If it can be built, I can build it.</strong></p>
 <p align="center">Custom software &nbsp; / &nbsp; AI systems &nbsp; / &nbsp; Cybersecurity &nbsp; / &nbsp; Games</p>
 <p align="center">
   <a href="#prime-projects">6 Prime Projects</a> &nbsp; / &nbsp;
+  <a href="#recruiter-snapshot">Roles &amp; skills</a> &nbsp; / &nbsp;
   <a href="#field-notes">Field notes</a> &nbsp; / &nbsp;
   <a href="#awesome-lists">Collections</a> &nbsp; / &nbsp;
   <a href="#get-in-touch">Work with me</a>
@@ -45,20 +46,20 @@
 <a href="https://github.com/Supersynergy/HeavenKey#readme">Explore the vault →</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Supersynergy/aya-neco"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/aya-neco.webp" alt="Aya Neco" width="100%"></a>
-<p><sub>04 &nbsp; / &nbsp; WALLET RESEARCH</sub></p>
-<h3><a href="https://github.com/Supersynergy/aya-neco">Aya Neco</a></h3>
-<p>What if a community could verify who contributed what? This research prototype connects contributions to outcomes through checkable receipts.</p>
-<a href="https://github.com/Supersynergy/aya-neco#readme">See the prototype →</a>
+<a href="https://github.com/Supersynergy/ruf"><img src="https://raw.githubusercontent.com/Supersynergy/ruf/main/docs/assets/social-preview.png" alt="Ruf" width="100%"></a>
+<p><sub>04 &nbsp; / &nbsp; MACOS + ANDROID</sub></p>
+<h3><a href="https://github.com/Supersynergy/ruf">Ruf</a></h3>
+<p>Click a number in Mail or a CRM on your Mac and place the call through your Android phone. Ruf connects the two devices using Android Debug Bridge (ADB).</p>
+<a href="https://github.com/Supersynergy/ruf#readme">Explore the dialer →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Supersynergy/agentmaster"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/agentmaster.webp" alt="AgentMaster" width="100%"></a>
-<p><sub>05 &nbsp; / &nbsp; DEVELOPER TOOLS</sub></p>
-<h3><a href="https://github.com/Supersynergy/agentmaster">AgentMaster</a></h3>
-<p>See what each coding assistant is doing in plain language and steer several sessions from a single terminal window.</p>
-<a href="https://github.com/Supersynergy/agentmaster#readme">See the terminal →</a>
+<a href="https://github.com/Supersynergy/awesome-awesome-best-of-repo-lists"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/awesome-awesome-best-of-repo-lists.webp" alt="Awesome Awesome" width="100%"></a>
+<p><sub>05 &nbsp; / &nbsp; OPEN SOURCE DISCOVERY</sub></p>
+<h3><a href="https://github.com/Supersynergy/awesome-awesome-best-of-repo-lists">Awesome Awesome</a></h3>
+<p>A curated directory of awesome lists, best-of rankings and resource catalogs. Find existing tools, compare alternatives and choose what to build yourself.</p>
+<a href="https://github.com/Supersynergy/awesome-awesome-best-of-repo-lists#readme">Browse the collection →</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Supersynergy/superiss"><img src="https://raw.githubusercontent.com/Supersynergy/Supersynergy/main/assets/projects/superiss.webp" alt="Superiss" width="100%"></a>
@@ -70,9 +71,26 @@
 </tr>
 </table>
 
+<a id="recruiter-snapshot"></a>
+
+## Engineering profile
+
+I build software across desktop, mobile, web and backend systems. My strongest work connects those layers: a Mac app that controls an Android phone, a password manager that works across browsers and devices, and tools that make AI agents accountable for their results.
+
+**Roles I’m open to** &nbsp; Staff Software Engineer · Principal Software Engineer · Founding Engineer · AI Systems Engineer · Developer Productivity Engineer
+
+| Specialization | Technologies and project experience |
+| :--- | :--- |
+| **AI infrastructure & LLM tooling** | [Superiss](https://github.com/Supersynergy/superiss) coordinates coding agents through the CLI and Model Context Protocol (MCP). [Synapse Memory](https://github.com/Supersynergy/synapse-memory) brings full-text search and persistent memory to agent workflows. |
+| **Cybersecurity & identity** | [HeavenKey](https://github.com/Supersynergy/HeavenKey) brings together Rust, TypeScript, WebAuthn, passkeys, encrypted device synchronization and browser extensions. |
+| **Systems & performance engineering** | [Find Everything](https://github.com/Supersynergy/find-everything) combines Swift, SwiftUI, AppKit and SQLite for native macOS file search and incremental indexing. |
+| **Data engineering & analytics** | My [DBMaster fork](https://github.com/Supersynergy/DBMaster/tree/build/20261216.148) extends a Rust and DuckDB workbench for SQL, Excel, CSV and cross-source data exploration. |
+| **Cross-platform applications** | [Ruf](https://github.com/Supersynergy/ruf) connects macOS and Android through ADB. [MDMaster](https://github.com/Supersynergy/MDMaster) brings Markdown editing, GitHub previews and Mermaid diagrams to the desktop. |
+| **Backend & platform engineering** | [Synergine](https://github.com/Supersynergy/synergine) is my open-source framework for AI services, with NATS messaging, SurrealDB, Meilisearch and observability. |
+
 <a id="about-maxim"></a>
 
-## What I build
+## Custom software & game development
 
 I work across the stack, from a database query or a native interface to the services behind a product. For custom projects, I can start with a rough idea, build a working prototype and take it through release.
 
@@ -80,7 +98,7 @@ I work across the stack, from a database query or a native interface to the serv
 - **Security & data** — passkeys, encrypted sync, search engines and tools for exploring large datasets.
 - **AI & infrastructure** — agent orchestration, searchable memory, APIs and automation for engineering teams.
 
-**More work** &nbsp; [Synergine](https://github.com/Supersynergy/synergine) · [Ruf](https://github.com/Supersynergy/ruf) · [MDMaster](https://github.com/Supersynergy/MDMaster) · [Synapse Memory](https://github.com/Supersynergy/synapse-memory) · [Agent Token Saver](https://github.com/Supersynergy/agent-token-saver)
+**More work** &nbsp; [Synergine](https://github.com/Supersynergy/synergine) · [MDMaster](https://github.com/Supersynergy/MDMaster) · [Synapse Memory](https://github.com/Supersynergy/synapse-memory) · [Agent Token Saver](https://github.com/Supersynergy/agent-token-saver)
 
 <a id="field-notes"></a>
 
@@ -99,13 +117,12 @@ I work across the stack, from a database query or a native interface to the serv
 
 ---
 
-<a id="recruiter-snapshot"></a>
 <a id="get-in-touch"></a>
 
 ## Work with me
 
 Have a product idea, a game mechanic to prototype or a workflow that needs a custom tool? Tell me who it’s for, what you want to change and what a good first version would do.
 
-I’m also open to staff, principal and founding engineering roles. My core stack includes **Rust, Swift, TypeScript, SQLite and DuckDB**.
+For hiring inquiries, please include the role, the team’s technical challenge and the working model. For confidential details, ask for a private channel first. GitHub issues are public.
 
 **[Start a conversation on GitHub →](https://github.com/Supersynergy/Supersynergy/issues/new)** &nbsp; · &nbsp; [Browse all repositories](https://github.com/Supersynergy?tab=repositories&type=source)
